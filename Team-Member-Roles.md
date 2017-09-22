@@ -9,16 +9,16 @@ Clayton Tuyn: Controller<br>
 
 Specific Team Member Assigned Tasks (Prototype & MVP):<br>
 
-Zachary Salim:<br>
+Zachary Salim<br>
 
 **Prototype:**<br>
 * Logic gate, input/output signal toolbar in GUI<br>
-* Youtube video production<br>
+* Youtube video production<br?
 **MVP:**<br>
-* Youtube video production<br>
+∗ Youtube video production<br>
 ∗ Readme document<br>
 ∗ Classes for input and output signals<br>
-* System to keep track of global coordinates of circuit elements in the work space.<br>
+∗ System to keep track of global coordinates of circuit elements in the work space<br>
 
 Ian Wilson:<br>
 
