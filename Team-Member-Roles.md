@@ -12,13 +12,13 @@ Specific Team Member Assigned Tasks (Prototype & MVP):<br>
 Zachary Salim<br>
 
 **Prototype:**<br>
-* Logic gate, input/output signal toolbar in GUI<br>
-* Youtube video production<br?
+1) Logic gate, input/output signal toolbar in GUI<br>
+2) Youtube video production<br>
 **MVP:**<br>
-∗ Youtube video production<br>
-∗ Readme document<br>
-∗ Classes for input and output signals<br>
-∗ System to keep track of global coordinates of circuit elements in the work space<br>
+1) Youtube video production<br>
+2) Readme document<br>
+3) Classes for input and output signals<br>
+4) System to keep track of global coordinates of circuit elements in the work space<br>
 
 Ian Wilson:<br>
 
