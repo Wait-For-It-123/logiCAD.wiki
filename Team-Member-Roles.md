@@ -11,7 +11,9 @@ Specific Team Member Assigned Tasks (Prototype & MVP)
 
 Zachary Salim:
 **Prototype:**
+
 * Logic gate, input/output signal toolbar in GUI
+
 * Youtube video production
 
 **MVP:**
