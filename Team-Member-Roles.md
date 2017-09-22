@@ -9,11 +9,11 @@ Clayton Tuyn: Controller<br>
 
 Specific Team Member Assigned Tasks (Prototype & MVP):<br>
 
-Zachary Salim<br>
+Zachary Salim:<br>
 
 **Prototype:**<br>
-1) Logic gate, input/output signal toolbar in GUI<br>
-2) Youtube video production<br>
+* Logic gate, input/output signal toolbar in GUI<br>
+* Youtube video production<br>
 
 **MVP:**<br>
 1) Youtube video production<br>
