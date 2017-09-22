@@ -14,6 +14,7 @@ Zachary Salim<br>
 **Prototype:**<br>
 1) Logic gate, input/output signal toolbar in GUI<br>
 2) Youtube video production<br>
+
 **MVP:**<br>
 1) Youtube video production<br>
 2) Readme document<br>
