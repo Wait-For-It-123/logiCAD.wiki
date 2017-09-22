@@ -36,32 +36,32 @@ Ian Wilson:<br>
 Christopher Orcutt:<br>
 
 **Prototype:**<br>
-∗ About section in user interface that tells user about software.<br>
-∗ Youtube video production<br>
+* About section in user interface that tells user about software.<br>
+* Youtube video production<br>
 
 **MVP:**<br>
-∗ Youtube video production<br>
-∗ Ensures that when user selects an option under the drop-down menus or clicks a button in the GUI that the appropriate thing is displayed / thing changes in the GUI.<br>
-∗ Ensures user has appropriate input method for changing input signal values for circuit testing.<br>
+* Youtube video production<br>
+* Ensures that when user selects an option under the drop-down menus or clicks a button in the GUI that the appropriate thing is displayed / thing changes in the GUI.<br>
+* Ensures user has appropriate input method for changing input signal values for circuit testing.<br>
 
 Al-Baqi Davies:<br>
 
 **Prototype:**<br>
-∗ Making or finding icons for logic gates, input and output signals<br>
-∗ Youtube video production<br>
+* Making or finding icons for logic gates, input and output signals<br>
+* Youtube video production<br>
 
 **MVP:**<br>
-∗ Youtube video production<br>
-∗ Ensures that model changes are properly reflected in the GUI at appropriate times<br>
-∗ Ensures  that  re-sizing  the  program  window  does  not  break the program or degrade the user experience significantly.<br>
+* Youtube video production<br>
+* Ensures that model changes are properly reflected in the GUI at appropriate times<br>
+* Ensures  that  re-sizing  the  program  window  does  not  break the program or degrade the user experience significantly.<br>
 
 Clayton Tuyn:<br>
 
 **Prototype:**<br>
-∗ Work space and side-bar for GUI<br>
-∗ Youtube video production<br>
+* Work space and side-bar for GUI<br>
+* Youtube video production<br>
 
 **MVP:**<br>
-∗ Youtube video production<br>
-∗ Algorithm that connects any two circuit elements with a wire using line-segments at 90-degree angles.  Uses coordinates of circuit elements.<br>
-∗ Ensures that user interaction with the GUI (button clicks, key presses) generates the appropriate event to notify the model of the change.<br>
+* Youtube video production<br>
+* Algorithm that connects any two circuit elements with a wire using line-segments at 90-degree angles.  Uses coordinates of circuit elements.<br>
+* Ensures that user interaction with the GUI (button clicks, key presses) generates the appropriate event to notify the model of the change.<br>
