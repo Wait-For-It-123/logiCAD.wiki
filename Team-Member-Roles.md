@@ -24,14 +24,14 @@ Zachary Salim:<br>
 Ian Wilson:<br>
 
 **Prototype:**<br>
-∗ Drop-down menus in GUI<br>
-∗ Youtube video production<br>
+* Drop-down menus in GUI<br>
+* Youtube video production<br>
 
 **MVP:**<br>
-∗ Youtube video production<br>
-∗ Readme document<br>
-∗ Classes for logic gates<br>
-∗ Code that allows for logic gate inter-communication to allow for signal propagation<br>
+* Youtube video production<br>
+* Readme document<br>
+* Classes for logic gates<br>
+* Code that allows for logic gate inter-communication to allow for signal propagation<br>
 
 Christopher Orcutt:<br>
 
