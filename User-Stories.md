@@ -10,8 +10,8 @@ User Stories for the MVP:
    they were real logic gates
 
 4. I want a button for input signals and a button for output signals. Both should be able to be placed in the 
-   work area and connected to the inputs and outputs of the gates. I want to be able to change the input (1 or  
-   0) values on the inputs and then see the resulting output signal changes.
+   work area and connected to the inputs and outputs of the gates. I want to be able to change the input 
+   (1 or 0) values on the inputs and then see the resulting output signal changes.
 
 User Stories for Add-on Features:
 
