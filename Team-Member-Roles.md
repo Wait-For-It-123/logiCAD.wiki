@@ -53,7 +53,7 @@ Al-Baqi Davies:<br>
 **MVP:**<br>
 * Youtube video production<br>
 * Ensures that model changes are properly reflected in the GUI at appropriate times<br>
-* Ensures  that  re-sizing  the  program  window  does  not  break the program or degrade the user experience significantly.<br>
+* Code that allows for logic gate inter-communication to allow for signal propagation.<br>
 
 Clayton Tuyn:<br>
 
