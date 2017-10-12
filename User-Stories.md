@@ -25,9 +25,9 @@ User Stories for Add-on Features:
 4. I want to be able to step through the simulation of my circuit and I want the wires and gates to change 
    colors as they are evaluated.
 
-5. I want to be able take a structural VHDL file and turn it into a circuit diagram automatically.
+5. I want to be able take a structural Verilog file and turn it into a circuit diagram automatically.
 
-6. I want to be able to generate a structural VHDL file from the circuit diagram I made in the program.
+6. I want to be able to generate a structural Verilog file from the circuit diagram I made in the program.
 
 7. I want to be able to generate a "K-map" from and simplify a Boolean algebra expression I enter into the 
    program.
