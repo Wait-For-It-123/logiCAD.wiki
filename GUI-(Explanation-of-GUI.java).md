@@ -12,4 +12,8 @@ The GUI class for LogiCAD powers all visual elements and handles all user intera
 3. Gate Constants (Special Cases)
    1. INVALID = -1: Invalid is the state in which no button has been selected and no action will be performed 
       when clicking in the workspace.
-   1. 
+   1. INPUT_LOGIC_0/1 = 7/8: The logic input can be either 0 or 1 and there are images to reflect that. If it is 
+      a 0 the state will be set to 7 and if a 1, 8.
+   1. OUTPUT_LOGIC_0/1/X = 10/11/12: These behave in the same way as the inputs. If the output in the circuit is 
+      a 0/1 the appropriate state/image is set/displayed. The X state is for an incomplete circuit/dangling 
+      wires and will be displayed if evaluate finds these.
