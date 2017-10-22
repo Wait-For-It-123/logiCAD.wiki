@@ -22,11 +22,11 @@ The String that you form should have the following format:
               `.`<br>
 `<object type of element_n><space><id of element_n>`<br>
 <br>
-For example, if workspaceElements currently contains two AndGate objects whose ids are "and0" and "and1", a single Input object whose id is "in0" and a single Output object whose id is "out0", your String could look like:
+For example, if workspaceElements currently contains two andGate objects whose ids are "and0" and "and1", a single Input object whose id is "in0" and a single Output object whose id is "out0", your String could look like:
 <br>
 <br>
-`AndGate and0`<br>
-`AndGate and1`<br>
+`andGate and0`<br>
+`andGate and1`<br>
 `Input in0`<br>
 `Output out0`<br>
 <br>
@@ -34,11 +34,11 @@ Alternatively, because order does NOT matter, the String could look like:
 <br>
 <br>
 `Output out0`<br>
-`AndGate and1`<br>
+`andGate and1`<br>
 `Input in0`<br>
-`AndGate and0`<br>
+`andGate and0`<br>
 <br>
-What DOES matter though, is that the type on any line corresponds to an id of the appropriate type.  For example, if the following pair were to be on any line of the String, the String would be incorrect (because all Input objects have an id that begins with "in" and all ids with "or" belong to OrGate objects):
+What DOES matter though, is that the type on any line corresponds to an id of the appropriate type.  For example, if the following pair were to be on any line of the String, the String would be incorrect (because all Input objects have an id that begins with "in" and all ids with "or" belong to orGate objects):
 <br>
 <br>
 `Input or3`
