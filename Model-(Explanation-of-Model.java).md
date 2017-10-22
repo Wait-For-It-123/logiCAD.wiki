@@ -5,7 +5,7 @@
 `private ArrayList<Object> workspaceElements` -- Holds the circuit element objects.  
 
 **Important Note**: this ArrayList holds objects of type `Object`.  Because every class in Java is a child of class Object, any type of object can be added to workspaceElements; however, for our use, only objects of type andGate, orGate, xorGate, xnorGae, notGate, norGate, nandGate (note: all of these previous types inherit from abstract class Gate), Input, or Output are stored within.  This was not the best design decision, because when accessing any object already inside of workspaceElements, you first need to determine what type of object you are dealing with.  To make this check, you should use the `instanceof` operator.  
-<br><br>
+<br>
 For example, the following code accesses the 0th element in workspaceElements, then the if else block determines whether the object is of type Gate, Input or Output:
 
                     Object obj = workspaceElements.get(0);
@@ -25,7 +25,7 @@ For example, the following code accesses the 0th element in workspaceElements, t
 
 
 
-**Important Methods:**<br>
+**Important Methods:**<br><br>
 `public void removeCircuitElementHelper(String id)` -- removes circuit element whose id matches argument id
 <br><br>
 
