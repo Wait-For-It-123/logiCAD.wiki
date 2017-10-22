@@ -27,7 +27,7 @@ The class structure of this java file is a little...terrible. The main class is 
 **GUI:**<br>
 This class holds all gui elements and is responsible for all gui interaction.
  
-**ScrollDemo2**extends JPanel implements MouseListener<br>
+**ScrollDemo2:** extends JPanel implements MouseListener<br>
 This class is from the borrowed code. This class creates a JScrollPane which contains a JPanel of type DrawingPane which is the main workspace for the application. Each interaction in this gui requires 2 clicks. the first is on the button of the action you wish to perform and the second is in the workspace to perform the action. The second click requires a second MouseListener for the workspace. The ArrayList of images to be used in the workspace is initialized in the InitializeImageContainer method. In this class we prevent two circuit elements from being placed too close together.
 
 **DrawingPane:** extends JPanel<br>
