@@ -24,7 +24,7 @@ For example, the following code accesses the 0th element in workspaceElements, t
 
 
 
-
+<br>
 **Important Methods:**<br><br>
 `public void removeCircuitElementHelper(String id)` -- removes circuit element whose id matches argument id
 <br><br>
