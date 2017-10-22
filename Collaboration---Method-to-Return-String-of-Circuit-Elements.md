@@ -6,7 +6,7 @@ The task is to write a method in Model.java that returns a String that lists all
 The method takes in no parameters and returns a String.  The signature for the method is:
 <br>
 <br>
-public String workspaceElementsToString()
+`public String workspaceElementsToString()`
 <br>
 <br>
 The method stub has already been created for you in Model.java.  It begins at line number: 37.
