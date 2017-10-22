@@ -12,7 +12,8 @@ Testing: Run the application and select any action, press 'escape' and see if yo
 
 Task 2 - File Writer: You need to write a method in Model.java that will take in a string and write it out to a 
          text file (name doesn't matter). This file will be written to the current directory of the executable. 
-         You will have a stubbed out method in Model.java called  `void fileWriter(String string)`. For more 
+         You will have a stubbed out method at the bottom of Model.java called `void fileWriter(String 
+         string)`. For more 
          information on Model.java please see GUI (Explanation of Model.java).
 
 Testing: Call the method with a string and check to see if a text file containing that string appears in the current directory.
