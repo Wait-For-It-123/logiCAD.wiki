@@ -1,0 +1,1 @@
+The code to make this change can be found in the GUI.java file between line 1076 and 1093. 
