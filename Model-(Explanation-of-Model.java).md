@@ -1,4 +1,8 @@
-### This page explains various important methods and variables that exist within Model.java file / class definition.
+### This page explains model in general and various important methods and variables that exist within Model.java file / class definition.
+
+**Model Class Purpose:**<br><br>
+Model handles all back-end logic and tasks, such as creating and removing circuit elements from the workspace, propagating and evaluating signals, and making connections between circuit elements.
+<br>
 
 **Important Variables:**
 
