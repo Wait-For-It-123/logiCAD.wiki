@@ -20,3 +20,7 @@ The GUI class for LogiCAD powers all visual elements and handles all user intera
    1. OUTPUT_LOGIC_0/1/X = 10/11/12: These behave in the same way as the inputs. If the output in the circuit is 
       a 0/1 the appropriate state/image is set/displayed. The X state is for an incomplete circuit/dangling 
       wires and will be displayed if evaluate finds these.
+
+**Class Structure:**
+The class structure of this java file is a little...terrible. The main class is the GUI class which has one method, run. Inside run is all of the gui functionality. To get our workspace running as you see it we borrowed code containing the ScrollDemo2 class which itself contains the DrawingPane class. Each serve their purpose in this mess of a GUI.
+
