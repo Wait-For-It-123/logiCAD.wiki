@@ -30,6 +30,8 @@ This class holds all gui elements and is responsible for all gui interaction.
 **ScrollDemo2:** extends JPanel implements MouseListener<br>
 This class is from the borrowed code. This class creates a JScrollPane which contains a JPanel of type DrawingPane which is the main workspace for the application. Each interaction in this gui requires 2 clicks. the first is on the button of the action you wish to perform and the second is in the workspace to perform the action. The second click requires a second MouseListener for the workspace. The ArrayList of images to be used in the workspace is initialized in the InitializeImageContainer method. In this class we prevent two circuit elements from being placed too close together.
 
+**ImageCoordAndType:**<br>
+This class holds the circuit element type, corresponding image, center coordinates, upper left coordinates, and buffer coordinates. This object tells the workspace what image to show when a circuit element is placed and gives the bounds (in pixels) of the displayed image. It also has the buffer space around the image in which no other image can be placed. The image bounds are used for circuit element selection for performing operations such as connect and delete.
+
 **DrawingPane:** extends JPanel<br>
-
-
+The paintComponent method has been overridden with our own code. This method is run anytime a change is made in the application. It first clears the screen and then draws all circuit elements and wires in the workspace. to show any changes made. 
