@@ -24,5 +24,12 @@ The GUI class for LogiCAD powers all visual elements and handles all user intera
 **Class Structure:**<br>
 The class structure of this java file is a little...terrible. The main class is the GUI class which has one method, run. Inside run is all of the gui functionality. To get our workspace running as you see it we borrowed code containing the ScrollDemo2 class which itself contains the DrawingPane class. Each serve their purpose in this mess of a GUI.
 
+**GUI:**<br>
+This class holds all gui elements and is responsible for all gui interaction.
+ 
+**ScrollDemo2**extends JPanel implements MouseListener<br>
+This class is from the borrowed code. This class creates a JScrollPane which contains a JPanel of type DrawingPane which is the main workspace for the application. Each interaction in this gui requires 2 clicks. the first is on the button of the action you wish to perform and the second is in the workspace to perform the action. The second click requires a second MouseListener for the workspace. The ArrayList of images to be used in the workspace is initialized in the InitializeImageContainer method. In this class we prevent two circuit elements from being placed too close together.
+
+**DrawingPane:** extends JPanel<br>
 
 
