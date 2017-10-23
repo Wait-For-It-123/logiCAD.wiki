@@ -8,4 +8,11 @@
 
 **Assigning Code Reviewer:** Your assigned code reviewer is stated in the issue you were assigned and in the corresponding wiki page. All questions regarding your task should be directed to your reviewer through the public channel for LogiCAD in Ryver.
 
+LogiCAD Team Members and their GitHub usernames are as follows:
+* Ian Wilson ------------ singularity471 
+* Zachary Salim --------- ZacharySalim 
+* Al-Baqi Davies -------- albaqida 
+* Clayton Tuyn ---------- Catuyn 
+* Christopher Orcutt ---- Wait-For-It-123
+
 **You must read the wiki page for your corresponding task for additional clarification.**
