@@ -15,8 +15,8 @@ The method stub has already been created for you in Model.java.  It begins at li
 The String that you form should have the following format:
 <br>
 <br>
-`<object type of element_0><space><id of element_0>`<br>
-`<object type of element_1><space><id of element_1>`<br>
+`<object type of element_0><space><id of element_0><newline>`<br>
+`<object type of element_1><space><id of element_1><newline>`<br>
               `.`<br>
               `.`<br>
               `.`<br>
