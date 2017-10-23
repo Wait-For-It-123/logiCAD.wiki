@@ -1,10 +1,10 @@
 **Gate class** (abstract class)
 <br>
 * Gate class implements interfaces In and Out (note: Out is never used)
-* The gate class has variables for the two input values and one output values for a logic gate.  
-* It also has two lists that keep track of all the children that the gate's output signal flows into.  One list (outputsIntoInputs1) keeps track of children into which the output signal flows into its first input, while the other list (outputsIntoInputs2) keeps track of those children into which the output signal flows into their second input.  
+* The gate class has variables for the two input values and one output value for a logic gate.  
+* It has two lists that keep track of all the children that the gate's output signal flows into.  One list (outputsIntoInputs1) keeps track of children into which the output signal flows into its first input, while the other list (outputsIntoInputs2) keeps track of those children into which the output signal flows into their second input.  
 * Every gate keeps track of its ancestors in a familyTree list.  
-* It also has variables for the gate's id, and coordinates.  
+* It has variables for the gate's id, and coordinates.  
 * Important methods are: 
    * `public int evaluateInputSignals()`, which performs the applicable logic operation on the inputs and returns the result 
    * `public int setInput(Object input)`, which sets an input object and returns an int corresponding to the input to which the connection was made. See the method comments for clarification about the int return value.
