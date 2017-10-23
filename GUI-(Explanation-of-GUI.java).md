@@ -22,7 +22,7 @@ The GUI class for LogiCAD powers all visual elements and handles all user intera
       wires and will be displayed if evaluate finds these.
 
 **Class Structure:**<br>
-The class structure of this java file is a little...terrible. The main class is the GUI class which has one method, run. Inside run is all of the gui functionality. To get our workspace running as you see it we borrowed code containing the ScrollDemo2 class which itself contains the DrawingPane class. Each serve their purpose in this mess of a GUI.
+The main class is the GUI class which has one method, run. Inside run is all of the gui functionality. To get our workspace running as you see it we borrowed code from an Oracle tutorial that we cite containing the ScrollDemo2 class which itself contains the DrawingPane class. 
 
 **GUI:**<br>
 This class holds all gui elements and is responsible for all gui interaction.
