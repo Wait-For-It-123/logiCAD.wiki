@@ -6,7 +6,7 @@
 
 **Creating Pull Requests:** When creating a pull request cite the issue for the task you chose. You should be comparing your branch to develop and request to merge into develop.
 
-**Assigning Code Reviewer:** Your assigned code reviewer is stated in the issue you were assigned and in the corresponding wiki page. All questions regarding your task should be directed to your reviewer through the public channel for LogiCAD in Ryver.
+**Assigning Code Reviewer:** Your assigned code reviewer / contact is stated in the issue you were assigned and in the corresponding wiki page. All questions regarding your task should be directed to your reviewer through the public channel for LogiCAD in Ryver.
 
 LogiCAD Team Members and their GitHub usernames are as follows:
 * Ian Wilson ------------ singularity471 
