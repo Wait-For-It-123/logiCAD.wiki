@@ -44,4 +44,4 @@ What DOES matter though, is that the type on any line corresponds to an id of th
 `Input or3`
 <br>
 <br>
-For additional clarification on what other methods or variables do, contain, or how to use them, see the "Model (Explanation of Model.java)" in the Wiki.
+For additional clarification on what other methods or variables do, contain, or how to use them, see the "Model (Explanation of Model.java)" page in the Wiki.  Pay careful attention to the section explaining the workspaceElements variable (at the top of the page).
