@@ -14,13 +14,16 @@ For example, the following code accesses the 0th element in workspaceElements, t
 
                     Object obj = workspaceElements.get(0);
 			if(obj instanceof Gate) {
-				// do something
+                           // if we are here, we know that
+                           // obj is of type Gate 
 			}
 			else if(obj instanceof Input) {
-				// do something else
+		           // if we are here, we know that
+                           // obj is of type Input
 			}
 			else if(obj instanceof Output) {
-				// do something else
+		           // if we are here, we know that
+                           // obj is of type Output
 			}
 
 
