@@ -1,6 +1,6 @@
 Reviewer/Contact: Ian Wilson
 
-The task is to write a method in Model.java that returns a String that lists all Gates, Inputs, and Outputs that currently exist in the workspace (workspaceElements ArrayList private variable in Model.java) by type and id. The order of listing the circuit elements does not matter.
+The task is to write a method in Model.java that returns a String that lists all Gates, Inputs, and Outputs that currently exist in the workspace (all elements contained in the workspaceElements variable in Model.java) by type and id. The order of listing the circuit elements does not matter.
 <br>
 <br>
 The method takes in no parameters and returns a String.  The signature for the method is:
