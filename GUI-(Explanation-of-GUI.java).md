@@ -35,3 +35,9 @@ This class holds the circuit element type, corresponding image, center coordinat
 
 **DrawingPane:** extends JPanel<br>
 The paintComponent method has been overridden with our own code. This method is run anytime a change is made in the application. It first clears the screen and then draws all circuit elements and wires in the workspace. to show any changes made. 
+
+**Save Button:**<br>
+The save button has been added to menuBar under the File menu. When save is clicked a file explorer pops up and allows the user to choose the location in which to save their work. The file must be save as a .lca file. When location and name for the file is chosen the user can click save. When save is clicked three model methods are called: FileInputAndOutput, serializeModelData, and getAbsolutePath. See the model wiki page for a description of these methods. Lastly, if the extension is correct then the file is saved. Otherwise, the program will throw an error and the user must restart the saving process.
+
+**Load Button:**<br>
+The Load button has also been added to the menuBar and File menu. A file explorer pops up when it is clicked. The user can choose any .lca file they have in their file system to load into LogiCAD. A dialogue box will appear warning the user about losing all current unsaved work if a file is loaded. Once a file is chosen All current workspace elements, connections and information are cleared from the ArrayLists, the model method loadStateFromString is called and the frame is redrawn to reflect the changes.
