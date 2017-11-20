@@ -27,3 +27,4 @@ The output class displays the final output signal values of the circuit element 
 
 **Wire Class**<br>
 This class bundles three line segments of type Line2D into one package.  Each wire in LogiCAD forming a connection is composed of three line segments.
+
