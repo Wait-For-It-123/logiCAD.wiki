@@ -1,6 +1,6 @@
 Welcome to the logiCAD wiki!
 
-Please visit our project website](https://logicad.site123.me/)
+Please visit our project [website](https://logicad.site123.me/)
 
 For Team Member Roles, see the Team Member Roles page.
 For User Stories, see the User Stories page.
