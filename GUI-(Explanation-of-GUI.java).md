@@ -38,3 +38,5 @@ The save button has been added to menuBar under the File menu. When save is clic
 
 **Load Button:**<br>
 The Load button has also been added to the menuBar and File menu. A file explorer pops up when it is clicked. The user can choose any .lca file they have in their file system to load into LogiCAD. A dialogue box will appear warning the user about losing all current unsaved work if a file is loaded. Once a file is chosen All current workspace elements, connections and information are cleared from the ArrayLists, the model method loadStateFromString is called and the frame is redrawn to reflect the changes.
+
+`public void loadStateFromString(String state)` - This method takes the state of a previously saved workspace in String form and builds the workspace back up to what the encoded text form represents by recreating circuit element objects, their connections, and restoring the values of global variables.
