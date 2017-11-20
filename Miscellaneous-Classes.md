@@ -24,3 +24,6 @@ The input class provides input values / signals to the circuit.  It is a parent 
 
 **Output Class**<br>
 The output class displays the final output signal values of the circuit element it is connected to.  An output can have at most one input source and can have no children.  An output can take in the values of 1 or 0 as a signal.  The method `public int setInput(Object input)` is used to set the output object's input source, and returns a 4 if connection is successful and 0 if not successful.
+
+**Wire Class**<br>
+This class bundles three line segments of type Line2D into one package.  Each wire in LogiCAD forming a connection is composed of three line segments.
