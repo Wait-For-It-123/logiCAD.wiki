@@ -2,7 +2,7 @@ Welcome to the logiCAD wiki!
 
 Please visit our project [website](https://logicad.site123.me/)
 
-For Team Member Roles, see the Team Member Roles page.
+For Team Member Roles, see the Team Member Roles page.<br>
 For User Stories, see the User Stories page.
 
 To learn more about the GUI class see the "GUI (Explanation of GUI.java)" page.<br>
