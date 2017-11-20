@@ -28,7 +28,8 @@ The output class displays the final output signal values of the circuit element 
 **Wire Class**<br>
 This class bundles three line segments of type Line2D into one package.  Each wire in LogiCAD forming a connection is composed of three line segments.
 
-**ImageCoordAndType:**<br>
+**ImageCoordAndType Class**<br>
 This class holds the circuit element type, corresponding image, center coordinates, upper left coordinates, and buffer coordinates. This object tells the workspace what image to show when a circuit element is placed and gives the bounds (in pixels) of the displayed image. It also has the buffer space around the image in which no other image can be placed. The image bounds are used for circuit element selection for performing operations such as connect and delete.
 
-
+**Connection Class**<br>
+This class packages a circuit connection of a parent circuit element and child circuit element along with the child input type into a single entity.  Parent and child are stored by their String ids.
