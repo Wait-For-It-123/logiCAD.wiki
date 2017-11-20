@@ -40,3 +40,22 @@ The save button has been added to menuBar under the File menu. When save is clic
 The Load button has also been added to the menuBar and File menu. A file explorer pops up when it is clicked. The user can choose any .lca file they have in their file system to load into LogiCAD. A dialogue box will appear warning the user about losing all current unsaved work if a file is loaded. Once a file is chosen All current workspace elements, connections and information are cleared from the ArrayLists, the GUI method loadStateFromString (see below) is called and the frame is redrawn to reflect the changes. 
 
 `public void loadStateFromString(String state)` - This method takes the state of a previously saved workspace in String form and builds the workspace back up to what the encoded text form represents by recreating circuit element objects, their connections, and restoring the values of global variables.
+
+**Delete Button**<br>
+Activates the delete function when clicked.  The next Gate, Input, or Output clicked in the workspace is removed along with all connecting wires.
+
+**Connect Button**<br>
+Activates the connect function when clicked. A connection is made by first clicking a source (parent) circuit element and then a destination (child) circuit element.  Invalid connections are not created and prompt an error message to be displayed.  Connections can continue to be formed as long as this is activated.
+
+**Toggle Input Button**<br>
+Activates the toggle input function when clicked.  When activated, any input that is clicked will change its signal value from 0 to 1 or from 1 to 0.  Inputs may be toggled as many times as the user wishes when this is activated.
+
+**Cancel Button**<br>
+Cancels the previously selected/activated function.
+
+**Evaluate Button**<br>
+Evaluates the circuit signals when clicked.  The signals are allowed to propagate from Inputs to Outputs through the circuit(s).  Final output values are displayed in the blue square Output boxes.  Only circuit(s) that are fully connected (no dangling wires / incompletely connected circuit elements (e.g., gate with missing input connection)) may be evaluated, or else an error message will be displayed.
+
+**Clear All Button**<br>
+This button clears the workspace of all circuit elements.  The user is prompted to confirm that this action is desired before proceeding.
+
