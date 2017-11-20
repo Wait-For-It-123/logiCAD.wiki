@@ -30,6 +30,8 @@ For example, the following code accesses the 0th element in workspaceElements, t
 
 
 **Important Methods:**<br><br>
+`public String serializeModelData()` -- converts circuit element objects in the workspace and important global variables maintaining program state into a text based representation in the form of a String.  Used in the save function.
+
 `public void removeCircuitElementHelper(String id)` -- removes circuit element whose id matches argument id
 <br><br>
 
